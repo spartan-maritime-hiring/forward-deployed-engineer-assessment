@@ -17,7 +17,7 @@ This is the job compressed into one week: get two AIS receiver stations live for
 - **Apply on LinkedIn first,** if you haven't already: [job post link].
 - **This role needs** the right to work in Malaysia, and work at client sites and remote sites, including travel by boat and work at height (with the right safety training).
 - **You need a GitHub account.** A free one is fine.
-- **Start any time before [last start date].** You can read this brief before your week starts.
+- **Start any time while the job post is open.** You can read this brief before your week starts.
 
 ## The scenario
 
@@ -107,7 +107,7 @@ We don't provide data. Use any source you're allowed to use, check its terms, an
 2. In your new repository, go to **Settings → Collaborators → Add people**, and add these three straight away. The client's messages can only reach you once `spartan-hiring-bot` has access.
    - `spartan-hiring-bot`: our automation account
    - `henry.lee@spartan-asia.com`: Henry Lee, [role]
-   - `chingloong.seow@lync-lab.com`: [CL's name], [role at Lync Lab, and why Lync Lab is involved]
+   - `chingloong.seow@lync-lab.com`: Ching Loong Seow, [role at Lync Lab, and why Lync Lab is involved]
 3. Keep **Issues** turned on (Settings → General → Features).
 4. Fill in `CANDIDATE.md` and commit it.
 5. `spartan-hiring-bot` then opens an issue in your repository with your start time and deadline, in Malaysia time.
@@ -126,15 +126,15 @@ We don't provide data. Use any source you're allowed to use, check its terms, an
 1. Fill in `SUBMISSION.md`, and check that `FIELD-WORK.md` and `ai-baseline/first-answer.md` are there.
 2. Before your deadline, publish a release from your main branch with the tag `submission`. (On your repository's page, open **Releases** and create a new release. Type `submission` as a new tag, then publish it.)
 3. We review your repository as it is at that release. If there's no release by your deadline, we review the last commit you pushed before it. You can keep working afterwards, but we don't look at later changes.
-4. Please keep the repository private, and leave the tag and our access in place, until [round end date]. After that, delete it or remove us whenever you like.
+4. Please keep the repository private, and leave the tag and our access in place, until the role is filled. After that, delete it or remove us whenever you like.
 
 ## No files by email or messages
 
-Everything for this assessment happens on github.com. Please don't send us files by email, LinkedIn or any other channel: we don't open attachments. We never send attachments, and we never ask you to install or run anything. If a message that claims to come from us has a file, or a link to anywhere other than github.com, don't open it: check with us at [hiring email].
+Everything for this assessment happens on github.com. Please don't send us files by email, LinkedIn or any other channel: we don't open attachments. We never send attachments, and we never ask you to install or run anything. If a message that claims to come from us has a file, or a link to anywhere other than github.com, don't open it: check with us at henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com.
 
 ## What happens next
 
-The last step is a final interview of about an hour with Henry and [CL's name], by invitation. You walk us through your work, and we ask you to explain and change parts of it.
+The last step is a final interview of about an hour with Henry and Ching Loong Seow, by invitation. You walk us through your work, and we ask you to explain and change parts of it.
 
 ## What we look for
 
@@ -152,8 +152,8 @@ The last step is a final interview of about an hour with Henry and [CL's name], 
 - Use only data and software you're allowed to use, and note any licences.
 - Don't use confidential material from a current or past employer.
 - Your work stays yours. `PRIVACY.md` explains how we handle your details and your work.
-- Questions about the process (not the technical work): email [hiring email] in plain text, without attachments. Answers to common questions go in `FAQ.md` in the public template: [template link].
-- If something serious gets in the way during your week, email [hiring email].
+- Questions about the process (not the technical work): email henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com in plain text, without attachments. Answers to common questions go in `FAQ.md` in the public template: https://github.com/spartan-maritime-hiring/forward-deployed-engineer-assessment.
+- If something serious gets in the way during your week, email henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com.
 
 ---
 

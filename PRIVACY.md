@@ -12,7 +12,7 @@ Spartan Maritime (M) Sdn Bhd runs this assessment.
 
 **Why:** to assess your application for this role.
 
-**Who sees it:** the hiring administrator and the two technical evaluators, Henry Lee of Spartan Maritime and [CL's name] of Lync Lab.
+**Who sees it:** the hiring administrator and the two technical evaluators, Henry Lee of Spartan Maritime and Ching Loong Seow of Lync Lab.
 
 **Who processes it for us:** LinkedIn (your application), GitHub (your repository and our notes) and Anthropic (AI-assisted review). Some of them process data outside Malaysia.
 
@@ -20,4 +20,4 @@ Spartan Maritime (M) Sdn Bhd runs this assessment.
 
 **How long we keep it:** [HR or a lawyer to confirm]
 
-**Your rights:** to ask for access to your details, or to have them corrected or deleted, write to [hiring email].
+**Your rights:** to ask for access to your details, or to have them corrected or deleted, write to henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com.
