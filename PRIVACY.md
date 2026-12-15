@@ -8,7 +8,7 @@ Spartan Maritime (M) Sdn Bhd runs this assessment.
 - **Why:** to assess your application and to contact you about it.
 - **Who handles it:** our hiring team, and Lync Lab, which reviews submissions with us. We also use Microsoft (email), GitHub, and Anthropic (AI tools that help us review your work). Some of them process data outside Malaysia.
 - **Do you have to give it?** No, but we can't assess your application without it.
-- **To ask about your data, or to see or correct it:** henry.lee@spartan-asia.com.
+- **To ask about your data, or to see or correct it:** reply to the email that invited you.
 
 ---
 
@@ -20,4 +20,4 @@ Spartan Maritime (M) Sdn Bhd menjalankan penilaian ini.
 - **Tujuan:** untuk menilai permohonan anda dan untuk menghubungi anda mengenainya.
 - **Siapa yang mengendalikannya:** pasukan pengambilan kami, dan Lync Lab, yang menilai hasil kerja bersama kami. Kami juga menggunakan Microsoft (e-mel), GitHub, dan Anthropic (alat AI yang membantu kami menilai kerja anda). Sebahagian daripada mereka memproses data di luar Malaysia.
 - **Adakah anda wajib memberikannya?** Tidak, tetapi kami tidak dapat menilai permohonan anda tanpanya.
-- **Untuk bertanya tentang data anda, atau untuk melihat atau membetulkannya:** henry.lee@spartan-asia.com.
+- **Untuk bertanya tentang data anda, atau untuk melihat atau membetulkannya:** balas e-mel yang menjemput anda.

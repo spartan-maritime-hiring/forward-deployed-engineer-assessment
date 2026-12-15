@@ -104,13 +104,10 @@ We don't provide data. Use any source you're allowed to use, check its terms, an
 ## How to start
 
 1. On this repository's page on GitHub, click **Use this template**, then **Create a new repository**. Choose your own account as the owner, and set the visibility to **Private**. Please don't fork it: forks of a public repository are public too. Your 7 days start when you create the repository; GitHub records the time.
-2. In your new repository, go to **Settings → Collaborators → Add people**, and add these three straight away. The client's messages can only reach you once `spartan-hiring-bot` has access.
-   - `spartan-hiring-bot`: our automation account
-   - `henry.lee@spartan-asia.com`: Henry Lee, Spartan Maritime
-   - `chingloong.seow@lync-lab.com`: Ching Loong Seow, Lync Lab, who reviews submissions with us
+2. In your new repository, go to **Settings → Collaborators → Add people**, and add `spartan-hiring-bot`, our automation account, straight away. The client's messages can only reach you once it has access.
 3. Keep **Issues** turned on (Settings → General → Features).
 4. Fill in `CANDIDATE.md` and commit it.
-5. `spartan-hiring-bot` then opens an issue in your repository with your start time and deadline, in Malaysia time.
+5. `spartan-hiring-bot` then opens an issue in your repository with your start time and deadline, in Malaysia time. It also gives the GitHub usernames of our reviewers: add them as collaborators too.
 
 ## Working in your repository
 
@@ -130,11 +127,11 @@ We don't provide data. Use any source you're allowed to use, check its terms, an
 
 ## No files by email or messages
 
-Everything for this assessment happens on github.com. Please don't send us files by email, LinkedIn or any other channel: we don't open attachments. We never send attachments, and we never ask you to install or run anything. If a message that claims to come from us has a file, or a link to anywhere other than github.com, don't open it: check with us at henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com.
+Everything for this assessment happens on github.com. Please don't send us files by email, LinkedIn or any other channel: we don't open attachments. We never send attachments, and we never ask you to install or run anything. If a message that claims to come from us has a file, or a link to anywhere other than github.com, don't open it: check with us by writing to the address that first invited you, in plain text.
 
 ## What happens next
 
-The last step is a final interview of about an hour with Henry and Ching Loong Seow, by invitation. You walk us through your work, and we ask you to explain and change parts of it.
+The last step is a final interview of about an hour with someone from Spartan, by invitation. You walk us through your work, and we ask you to explain and change parts of it.
 
 ## What we look for
 
@@ -152,8 +149,8 @@ The last step is a final interview of about an hour with Henry and Ching Loong S
 - Use only data and software you're allowed to use, and note any licences.
 - Don't use confidential material from a current or past employer.
 - Your work stays yours. `PRIVACY.md` explains what we do with your details.
-- Questions about the process (not the technical work): email henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com in plain text, without attachments. Common questions are answered in `FAQ.md`.
-- If something serious gets in the way during your week, email henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com.
+- Questions about the process (not the technical work): reply to the email that invited you, in plain text, without attachments. Common questions are answered in `FAQ.md`.
+- If something serious gets in the way during your week, reply to the email that invited you.
 
 ---
 
