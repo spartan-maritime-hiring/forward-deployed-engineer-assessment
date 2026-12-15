@@ -81,7 +81,7 @@ Build a working version of the data path for one station. Use virtual machines o
 
 ### Part 4: Messages from the client
 
-The client will write to you twice, on about day 3 and day 5 of your week. Each message arrives as a new issue in your repository, opened by `spartan-hiring-bot`, and GitHub notifies you (check your notification settings). Reply in the issue as you would to a real client, and change your plan or build if you need to.
+The client will write to you twice, on about day 3 and day 5 of your week. Each message arrives as a new issue in your repository, opened by `spartan-hiring-bot`, and GitHub notifies you (check your notification settings). Replying is optional. If you do reply, write in the issue as you would to a real client, and change your plan or build if you need to. A good reply is a chance to show how you handle a client.
 
 ## Where to find AIS data (if you need it)
 
@@ -116,8 +116,8 @@ We don't provide data. Use any source you're allowed to use, check its terms, an
 
 - **Everything goes in your repository:** code and configuration with a README that lets us run it, and your documents in Markdown (diagrams as images). Keep the main design and handover documents to about 6,000 words; appendices are fine.
 - **Push at least once a day.** Your history shows us how you worked. Please don't rewrite the history of your main branch (no force-pushing).
-- **Reply to the client** in the issues.
-- **Recording.** A screen recording of up to 10 minutes showing your failure tests, with you talking us through them. Upload it as an unlisted video on YouTube, Vimeo or Loom, and put the link in `SUBMISSION.md`.
+- **Replies to the client (optional)** go in the issues.
+- **Recording (optional bonus).** A screen recording of up to 10 minutes showing your failure tests, with you talking us through them. If you make one, upload it as an unlisted video on YouTube, Vimeo or Loom, and put the link in `SUBMISSION.md`.
 - **Tests (optional).** If your tests run with GitHub Actions in your repository, the results count as evidence.
 - **Leave out** passwords, keys and anything else you're not allowed to share.
 
@@ -142,7 +142,7 @@ The last step is a final interview of about an hour with Henry and Ching Loong S
 - Field and network engineering that would work on a real roof or tower, in Malaysian weather.
 - Systems that recover by themselves, with proof rather than claims.
 - Good judgement under limits: what you chose to do, to skip and to assume.
-- How you work with the client in writing: your questions, assumptions and replies.
+- How you work with the client in writing: your questions and assumptions, and your replies if you send any.
 - Clear, honest documents.
 
 ## Ground rules

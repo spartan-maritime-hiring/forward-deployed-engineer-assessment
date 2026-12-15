@@ -1,5 +1,5 @@
 # Submission
-- Recording link (unlisted, on YouTube, Vimeo or Loom):
+- Recording link, if you made one (optional; unlisted, on YouTube, Vimeo or Loom):
 - Hours spent, roughly:
 - AI tools used, and what for:
 - Where your test data came from, and its terms:
