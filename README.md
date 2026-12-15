@@ -14,10 +14,10 @@ This is the job compressed into one week: get two AIS receiver stations live for
 
 ## Before you start
 
-- **Apply on LinkedIn first,** if you haven't already: [job post link].
+- **This assessment is for people who applied for this role.** If we sent you this link, you're in the right place.
 - **This role needs** the right to work in Malaysia, and work at client sites and remote sites, including travel by boat and work at height (with the right safety training).
 - **You need a GitHub account.** A free one is fine.
-- **Start any time while the job post is open.** You can read this brief before your week starts.
+- **Start any time before Wed 6 Jan 2027.** You can read this brief before your week starts.
 
 ## The scenario
 
