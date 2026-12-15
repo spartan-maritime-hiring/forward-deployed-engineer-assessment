@@ -1,6 +1,6 @@
 # Common questions
 
-Questions about the process, with our answers. We add to this during the round, so check the original template for the latest version.
+Questions about the process, with our answers.
 
 **When do my 7 days start?**
 When you create your repository from the template. GitHub records the time.

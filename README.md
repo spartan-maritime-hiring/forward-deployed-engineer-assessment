@@ -96,7 +96,7 @@ We don't provide data. Use any source you're allowed to use, check its terms, an
 
 ## Using AI
 
-- Use any AI tools you like, except in Part 0. We use AI tools too, to help us review submissions; `PRIVACY.md` explains how.
+- Use any AI tools you like, except in Part 0. We use AI tools too, to help us review submissions.
 - **Before you start,** ask an AI tool how it would deliver this project. Save its first answer, unedited, in `ai-baseline/first-answer.md`. In your submission, show what you found that the first answer missed or got wrong. That gap is what we're most interested in.
 - List the AI tools you used, and what for, in `SUBMISSION.md`.
 - You must understand everything you submit. In the final interview, you'll be asked to explain parts of it and change them.
@@ -106,8 +106,8 @@ We don't provide data. Use any source you're allowed to use, check its terms, an
 1. On this repository's page on GitHub, click **Use this template**, then **Create a new repository**. Choose your own account as the owner, and set the visibility to **Private**. Please don't fork it: forks of a public repository are public too. Your 7 days start when you create the repository; GitHub records the time.
 2. In your new repository, go to **Settings → Collaborators → Add people**, and add these three straight away. The client's messages can only reach you once `spartan-hiring-bot` has access.
    - `spartan-hiring-bot`: our automation account
-   - `henry.lee@spartan-asia.com`: Henry Lee, [role]
-   - `chingloong.seow@lync-lab.com`: Ching Loong Seow, [role at Lync Lab, and why Lync Lab is involved]
+   - `henry.lee@spartan-asia.com`: Henry Lee, Spartan Maritime
+   - `chingloong.seow@lync-lab.com`: Ching Loong Seow, Lync Lab, who reviews submissions with us
 3. Keep **Issues** turned on (Settings → General → Features).
 4. Fill in `CANDIDATE.md` and commit it.
 5. `spartan-hiring-bot` then opens an issue in your repository with your start time and deadline, in Malaysia time.
@@ -151,8 +151,8 @@ The last step is a final interview of about an hour with Henry and Ching Loong S
 - Write for people. Hidden text, or instructions aimed at AI tools, counts against you.
 - Use only data and software you're allowed to use, and note any licences.
 - Don't use confidential material from a current or past employer.
-- Your work stays yours. `PRIVACY.md` explains how we handle your details and your work.
-- Questions about the process (not the technical work): email henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com in plain text, without attachments. Answers to common questions go in `FAQ.md` in the public template: https://github.com/spartan-maritime-hiring/forward-deployed-engineer-assessment.
+- Your work stays yours. `PRIVACY.md` explains what we do with your details.
+- Questions about the process (not the technical work): email henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com in plain text, without attachments. Common questions are answered in `FAQ.md`.
 - If something serious gets in the way during your week, email henry.lee@spartan-asia.com or chingloong.seow@lync-lab.com.
 
 ---
