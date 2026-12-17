@@ -15,7 +15,8 @@ This is the job compressed into one week: get two AIS receiver stations live for
 ## Before you start
 
 - **This assessment is for people who applied for this role.** If we sent you this link, you're in the right place.
-- **This role needs** the right to work in Malaysia, and work at client sites and remote sites, including travel by boat and work at height (with the right safety training).
+- **This role is open to Malaysian citizens only.** Some of our work is for the government with sensitive data, which only Malaysian citizens may handle. We can't sponsor work visas or permits.
+- **This role needs** work at client sites and remote sites, including travel by boat and work at height (with the right safety training).
 - **You need a GitHub account.** A free one is fine.
 - **Start any time before Wed 6 Jan 2027.** You can read this brief before your week starts.
 
