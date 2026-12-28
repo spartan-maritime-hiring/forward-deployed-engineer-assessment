@@ -4,10 +4,10 @@
 
 ## About this assessment
 
-This is the job compressed into one week: get two AIS receiver stations live for a client, from the site plan to live data on our platform, with limited money, time and help. (AIS, the Automatic Identification System, is the VHF radio system ships use to broadcast their identity, position, course and speed.)
+This is the job compressed into one week: get an AIS receiver station live for a client, from the site plan to live data on our platform, with limited money, time and help. (AIS, the Automatic Identification System, is the VHF radio system ships use to broadcast their identity, position, course and speed.)
 
-- **Time:** 7 days (168 hours) from when you create your copy of this repository, so you choose when to start. We expect most people to spend 15–20 hours. Please don't spend more than 25.
-- **It all happens online, in writing.** There are no calls or meetings during your week. You work in your own private copy of this repository on GitHub, and the client writes to you there.
+- **Time:** 7 days (168 hours) from when you create your copy of this repository, so you choose when to start. We expect most people to spend 8–10 hours. Please don't spend more than 12.
+- **It all happens online, in writing.** There are no calls or meetings during your week. You work in your own private copy of this repository on GitHub.
 - **You won't finish everything well, and that's deliberate.** Decide what matters most, do that properly, and tell us what you left out and why.
 - **We give you very little on purpose, and no data.** Finding what you need, and judging whether to trust it, is part of the work.
 - **AI tools are allowed, except in Part 0.** See "Using AI" below.
@@ -22,23 +22,25 @@ This is the job compressed into one week: get two AIS receiver stations live for
 
 ## The scenario
 
-Spartan has signed a three-month pilot with a port operator (the client). The client wants to see live vessel positions from two new receive-only AIS stations on our platform by the end of next week.
+This scenario is made up for the assessment.
+
+Spartan has signed a three-month pilot with a port operator (the client). The client wants to see live vessel positions from a new receive-only AIS station on our platform by the end of next week.
 
 In the story, it's Friday afternoon. You use your real week to plan and to prepare what you can in advance. The installation itself happens in the story's next week, Monday to Friday.
 
-| | Site A: port operations building | Site B: offshore light tower |
-|---|---|---|
-| Location | On the waterfront, about 3 km from the main shipping channel | A small, uninhabited island about 12 km offshore |
-| Height | 4 storeys, with roof access | The top of the tower is about 25 m above sea level |
-| Power | Mains | None you can use; bring your own solar |
-| Connectivity | The client expects it to use their corporate network | No fixed line; the mobile signal is patchy |
-| Access | Office hours | By boat, twice next week; nobody on site |
+| | The site: port operations building |
+|---|---|
+| Location | On the waterfront, about 3 km from the main shipping channel |
+| Height | 4 storeys, with roof access |
+| Power | Mains |
+| Connectivity | The client expects the station to use their corporate network |
+| Access | Office hours |
 
 You are the only engineer on this project. You have:
 
-- **Money:** a hardware budget of RM 10,000 per site. You won't buy anything, but every item you choose must be real and available in Malaysia in time.
+- **Money:** a hardware budget of RM 10,000. You won't buy anything, but every item you choose must be real and available in Malaysia in time.
 - **Tools:** your laptop and any free cloud, virtual machine or container tools.
-- **The client, in writing only:** everything the client has told us so far is in the client pack at the end of this brief, and in your repository. Their IT manager can't take calls, and the client won't answer questions during your week. Read the pack carefully: not everything that matters is in the obvious place. Where you don't know something, make a sensible assumption, write it down, and note the question you'd ask.
+- **The client, in writing only:** everything the client has told us so far is in the client pack at the end of this brief, and in your repository. The client won't answer questions during your week. Read the pack carefully: not everything that matters is in the obvious place. Where you don't know something, make a sensible assumption, write it down, and note the question you'd ask.
 - **Data:** none from us. Use any AIS data you can get and are allowed to use. "Where to find AIS data" below has some starting points.
 
 ## What to deliver
@@ -55,34 +57,30 @@ If you've also had to get equipment online on a network you didn't control, add 
 
 Write this part yourself, without AI tools. It's about your own experience, and it comes up again in the final interview.
 
-### Part 1: Plan and design (both sites)
+### Part 1: Plan and design
 
-1. **Coverage.** How far out will each station pick up ships? Show your working, and say what you'd check on site to confirm it.
-2. **Bill of materials.** Real parts with model numbers, prices and where you'd buy them, within budget.
-3. **Physical installation.** Antenna position and mounting, cabling, lightning and surge protection, earthing, enclosures for a hot, wet and salty site, and power. For Site B, size the solar panel and battery, and show your working.
-4. **Network and security.** How each site connects, with a backup path; how you get in remotely when something breaks; what you'll ask the client's IT team to allow; and how you'll harden the edge server.
-5. **Plan for next week.** Day by day, Monday to Friday: what you build and test before going on site, how you install and commission each station, what could go wrong on the day, and your fallback. Include anything you'd set in motion this afternoon.
-6. **Questions and assumptions.** The questions you would still ask the client. For each one, the assumption you made and what changes if it's wrong.
+In `DESIGN.md`, in up to about 1,500 words and one network diagram, cover:
+
+1. **Coverage.** How far out, and in which directions, will the station pick up ships? Show your working, and say what you'd check on site to confirm it.
+2. **Parts list.** The main items, with model numbers, prices and where you'd buy them, within budget.
+3. **Installation.** Antenna position and mounting, cabling, lightning and surge protection, earthing, an enclosure for a hot, wet and salty site, and what happens when the power fails.
+4. **Network and security.** How the station connects, with a backup path; how you get in remotely when something breaks; what you'll ask the client's IT team to allow; and how you'll harden the edge server.
+5. **Plan for next week.** Monday to Friday, in a few lines a day, with what could go wrong and your fallback. Include anything you'd set in motion this afternoon.
+6. **Questions and assumptions.** Up to five questions you'd still ask the client. For each one, the assumption you made and what changes if it's wrong.
 
 ### Part 2: Build it (virtually)
 
-Build a working version of the data path for one station. Use virtual machines or containers in place of the hardware, and replay real AIS data in place of the radio. You don't need to build a map or dashboard. In your README, say where your data came from and under what terms, and what you added to test the awkward cases.
+Build a small working version of the station's data path. Use virtual machines or containers in place of the hardware, and replay real AIS data in place of the radio. You don't need to build a map or dashboard. In a short `BUILD.md`, say how to run it, where your data came from and under what terms, and what you added to test the awkward cases.
 
 1. **Edge server.** Reads the AIS data (NMEA sentences) from the "receiver", keeps a local buffer and sends the data over a secure link to a central broker. It must recover by itself after the link drops and after a reboot, without silently losing data.
-2. **Central side.** A message broker (Kafka or similar) and PostgreSQL, with the data landing in a table. Add SQL or a script that checks, for each station, whether its data is fresh and complete.
-3. **Monitoring and alerts** for at least: station silent, message rate falling, link down, disk filling up, clock drift and certificates about to expire.
-4. **Automation.** Bring up a second station from your scripts or configuration, and tell us how long it took.
-5. **Proof.** Run failure tests (link down for 15 minutes, edge server reboot, broker restart) and show that the message counts match end to end afterwards.
+2. **Central side.** A message broker (Kafka, MQTT or similar) and PostgreSQL, with the data landing in a table. Add a query or script that checks whether the station's data is fresh and complete.
+3. **Alerts.** Three that work: station silent, link down and clock drift. List any others you'd add.
+4. **Automation.** One command or script brings it all up from nothing.
+5. **Proof.** Run two failure tests (link down for 15 minutes, and an edge server reboot), save the output, and show that the message counts match end to end afterwards.
 
 ### Part 3: Handover to the client
 
-1. An as-built document with a network diagram.
-2. A one-page runbook for the client's staff: what to check, and who to call, when a station shows red. A Bahasa Malaysia version is a bonus.
-3. The acceptance tests you'd ask the client to sign off.
-
-### Part 4: Messages from the client
-
-The client will write to you twice, on about day 3 and day 5 of your week. Each message arrives as a new issue in your repository, opened by `spartan-hiring-bot`, and GitHub notifies you (check your notification settings). Replying is optional. If you do reply, write in the issue as you would to a real client, and change your plan or build if you need to. A good reply is a chance to show how you handle a client.
+In `RUNBOOK.md`, write one page for the client's staff: what to check, and who to call, when the station shows red, and the tests you'd ask the client to sign off. A Bahasa Malaysia version is a bonus.
 
 ## Where to find AIS data (if you need it)
 
@@ -105,17 +103,17 @@ We don't provide data. Use any source you're allowed to use, check its terms, an
 ## How to start
 
 1. On this repository's page on GitHub, click **Use this template**, then **Create a new repository**. Choose your own account as the owner, and set the visibility to **Private**. Please don't fork it: forks of a public repository are public too. Your 7 days start when you create the repository; GitHub records the time.
-2. In your new repository, go to **Settings → Collaborators → Add people**, and add `spartan-hiring-bot`, our automation account, straight away. The client's messages can only reach you once it has access.
+2. In your new repository, go to **Settings → Collaborators → Add people**, and add `spartan-hiring-bot`, our automation account, straight away. It can only confirm your deadline once it has access.
 3. Keep **Issues** turned on (Settings → General → Features).
 4. Fill in `CANDIDATE.md` and commit it.
 5. `spartan-hiring-bot` then opens an issue in your repository with your start time and deadline, in Malaysia time. It also gives the GitHub usernames of our reviewers: add them as collaborators too.
 
 ## Working in your repository
 
-- **Everything goes in your repository:** code and configuration with a README that lets us run it, and your documents in Markdown (diagrams as images). Keep the main design and handover documents to about 6,000 words; appendices are fine.
-- **Push at least once a day.** Your history shows us how you worked. Please don't rewrite the history of your main branch (no force-pushing).
-- **Replies to the client (optional)** go in the issues.
-- **Recording (optional bonus).** A screen recording of up to 10 minutes showing your failure tests, with you talking us through them. If you make one, upload it as an unlisted video on YouTube, Vimeo or Loom, and put the link in `SUBMISSION.md`.
+- **Everything goes in your repository:** your documents in Markdown (diagrams as images), and your code and configuration.
+- **We read your work on github.com and don't run your code.** So show us what it did: save the output of your tests in `results/`, as text. Keep each text file under 200 KB.
+- **Push at least once a day that you work on it.** Your history shows us how you worked. Please don't rewrite the history of your main branch (no force-pushing).
+- **Recording (optional bonus).** A screen recording of up to 5 minutes showing your failure tests, with you talking us through them. If you make one, upload it as an unlisted video on YouTube, Vimeo or Loom, and put the link in `SUBMISSION.md`.
 - **Tests (optional).** If your tests run with GitHub Actions in your repository, the results count as evidence.
 - **Leave out** passwords, keys and anything else you're not allowed to share.
 
@@ -140,7 +138,7 @@ The last step is a final interview of about an hour with someone from Spartan, b
 - Field and network engineering that would work on a real roof or tower, in Malaysian weather.
 - Systems that recover by themselves, with proof rather than claims.
 - Good judgement under limits: what you chose to do, to skip and to assume.
-- How you work with the client in writing: your questions and assumptions, and your replies if you send any.
+- How you deal with the client in writing: your questions, your assumptions and the runbook.
 - Clear, honest documents.
 
 ## Ground rules
@@ -157,7 +155,7 @@ The last step is a final interview of about an hour with someone from Spartan, b
 
 ## Client pack
 
-These four documents are also in your repository under `client-pack/`. Names in square brackets stand in for real ones.
+These three documents are also in your repository under `client-pack/`. Names in square brackets stand in for real ones.
 
 ### 1. Kick-off email from the client
 
@@ -167,18 +165,16 @@ These four documents are also in your repository under `client-pack/`. Names in 
 >
 > Hi all,
 >
-> Thanks for getting the pilot started. We'd like to see ships from both new stations on your platform by the end of next week, so we can show our management.
+> Thanks for getting the pilot started. We'd like to see ships from the new station on your platform by the end of next week, so we can show our management.
 >
 > Our IT manager, [Name], is tied up with an audit and can't take calls at the moment. Please put any IT questions in writing and I'll pass them on when they're free. I've included the relevant part of our IT policy.
 >
-> The building team will help you with Site A. For Site B, the marine authority runs a boat to the island on Tuesday and Thursday next week. Their note is below.
+> The building team will help you with the roof.
 >
 > Regards,
 > [Name]
 
 ### 2. Site visit notes (from our sales lead)
-
-**Site A: port operations building**
 
 - Four storeys. The roof is reached through the lift motor room.
 - Good view east and north-east, over the channel and the anchorage. To the north, a neighbouring warehouse blocks the view at roof level.
@@ -186,18 +182,13 @@ These four documents are also in your repository under `client-pack/`. Names in 
 - Power: one 13 A socket in the lift motor room. I didn't see a UPS.
 - Facilities issue roof permits with 2 working days' notice. Work 9 am to 5 pm only, and not during thunderstorms.
 
-**Site B: offshore light tower**
-
-- I didn't go out to the island.
-- The marine authority's staff say one mobile network works at the top of the tower and the other is weak. They couldn't remember which.
-
 ### 3. Client IT policy (extract)
 
 > **4. Network access**
 >
 > - 4.1 Devices may connect to the corporate network only after they are registered in the IT asset register.
 > - 4.2 Devices are placed on a device VLAN and get their addresses by DHCP. A static address needs a change request.
-> - 4.3 All internet access from the corporate network goes through the corporate web proxy. Direct outbound connections are not permitted. Inbound connections from the internet are not permitted.
+> - 4.3 All internet access from the corporate network goes through the corporate web proxy, which inspects TLS traffic. Direct outbound connections are not permitted. Inbound connections from the internet are not permitted.
 > - 4.4 Changes to firewall or proxy rules are approved by the weekly Change Advisory Board, which meets on Tuesdays. Allow 5 working days.
 > - 4.5 The guest Wi-Fi is for visitors' personal devices only.
 >
@@ -206,9 +197,3 @@ These four documents are also in your repository under `client-pack/`. Names in 
 > - 6.2 Removable storage media must not be used on devices connected to the corporate network.
 > - 6.4 Security patches must be applied within 30 days of release.
 > - 6.5 Remote access by third parties must be approved by IT Security, and is reviewed every quarter.
-
-### 4. Note from the marine authority
-
-> - The tower and its navigation light belong to the marine authority. Climbing the tower requires our escort. Contact us to book.
-> - The light's solar panel and batteries must not be used or disturbed.
-> - Boats leave the jetty at 08:00 and return at 16:00, on Tuesday and Thursday next week.
