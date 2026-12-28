@@ -2,19 +2,25 @@
 
 **Spartan Maritime**
 
+## Congratulations, and welcome! 🎉
+
+If we sent you this link, you've been selected for the next stage, and we're excited to see what you can do.
+
+Picture a rooftop by the sea, with ships passing 3 km away and a client who wants to see them live by next Friday. You're the engineer who makes it happen. There's no single right answer here, so bring your experience, your curiosity and your own ideas, and enjoy it.
+
 ## About this assessment
 
 This is the job compressed into one week: get an AIS receiver station live for a client, from the site plan to live data on our platform, with limited money, time and help. (AIS, the Automatic Identification System, is the VHF radio system ships use to broadcast their identity, position, course and speed.)
 
 - **Time:** 7 days (168 hours) from when you create your copy of this repository, so you choose when to start. We expect most people to spend 8–10 hours. Please don't spend more than 12.
 - **It all happens online, in writing.** There are no calls or meetings during your week. You work in your own private copy of this repository on GitHub.
-- **You won't finish everything well, and that's deliberate.** Decide what matters most, do that properly, and tell us what you left out and why.
-- **We give you very little on purpose, and no data.** Finding what you need, and judging whether to trust it, is part of the work.
-- **AI tools are allowed, except in Part 0.** See "Using AI" below.
+- **You don't have to do everything.** Nobody finishes it all well in this time, and that's deliberate. Choose what matters most, do that properly, and tell us what you left out and why.
+- **You have room to do it your way.** We give you very little on purpose, and no data. Finding what you need, and judging whether to trust it, is part of the work.
+- **Use AI tools as much as you like, except in Part 0.** See "Using AI" below.
 
 ## Before you start
 
-- **This assessment is for people who applied for this role.** If we sent you this link, you're in the right place.
+- **This assessment is for people we've invited.** If we sent you this link, you're in the right place.
 - **This role is open to Malaysian citizens only.** Some of our work is for the government with sensitive data, which only Malaysian citizens may handle. We can't sponsor work visas or permits.
 - **This role needs** work at client sites and remote sites, including travel by boat and work at height (with the right safety training).
 - **You need a GitHub account.** A free one is fine.
@@ -130,7 +136,7 @@ Everything for this assessment happens on github.com. Please don't send us files
 
 ## What happens next
 
-The last step is a final interview of about an hour with someone from Spartan, by invitation. You walk us through your work, and we ask you to explain and change parts of it.
+First, well done: this is a serious piece of work, and you'll have finished it. If you go through, there's just one more step: a final interview of about an hour with someone from Spartan, by invitation. You walk us through your work, and we ask you to explain and change parts of it. We're looking forward to hearing how you think.
 
 ## What we look for
 
